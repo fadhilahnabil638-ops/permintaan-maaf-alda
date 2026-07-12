@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>I'm Really Sorry ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+  
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#09060f;
+overflow-x:hidden;
+color:white;
+}
+
+/* Background */
+body::before{
+content:'';
+position:fixed;
+width:100%;
+height:100%;
+background:
+radial-gradient(circle at top left,#7b2cbf55,transparent 40%),
+radial-gradient(circle at bottom right,#ff4d9d55,transparent 40%);
+z-index:-2;
+}
+
+/* Bintang */
+.stars span{
+position:absolute;
+width:2px;
+height:2px;
+background:white;
+border-radius:50%;
+animation:blink 2s infinite;
+}
+
+@keyframes blink{
+50%{
+opacity:.2;
+transform:scale(.4);
+}
+}
+
+/* Hero */
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:45px;
+font-family:'Dancing Script',cursive;
+color:#ff66b3;
+margin-bottom:20px;
+}
+
+.hero p{
+max-width:650px;
+line-height:1.8;
+color:#ddd;
+}
+
+.btn{
+margin-top:40px;
+padding:15px 35px;
+border:none;
+border-radius:40px;
+background:linear-gradient(45deg,#ff4d9d,#8a2be2);
+color:white;
+font-size:18px;
+cursor:pointer;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+box-shadow:0 0 25px #ff4d9d;
+}
+
+/* Surat */
+
+.section{
+padding:100px 10%;
+}
+
+.card{
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(15px);
+border:1px solid rgba(255,255,255,.08);
+padding:40px;
+border-radius:25px;
+line-height:2;
+}
+
+.card h2{
+font-family:'Dancing Script';
+font-size:42px;
+margin-bottom:25px;
+color:#ff80bf;
+text-align:center;
+}
+
+.card p{
+margin-bottom:18px;
+color:#f1f1f1;
+}
+
+/* Galeri */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(170px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.photo{
+background:white;
+padding:12px;
+border-radius:5px;
+color:black;
+transform:rotate(-3deg);
+transition:.3s;
+}
+
+.photo:hover{
+transform:scale(1.05) rotate(0deg);
+}
+
+.photo img{
+width:100%;
+border-radius:4px;
+}
+
+.photo p{
+text-align:center;
+margin-top:10px;
+font-family:'Dancing Script';
+font-size:22px;
+}
+
+/* Countdown */
+
+.count{
+text-align:center;
+margin-top:80px;
+}
+
+.count h2{
+font-size:40px;
+font-family:'Dancing Script';
+color:#ff66b3;
+margin-bottom:20px;
+}
+
+.timer{
+font-size:45px;
+font-weight:bold;
+color:#fff;
+}
+
+/* Tombol */
+
+.buttons{
+margin-top:70px;
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+padding-bottom:100px;
+}
+
+.yes,.no{
+padding:18px 35px;
+font-size:18px;
+border:none;
+border-radius:50px;
+cursor:pointer;
+transition:.3s;
+}
+
+.yes{
+background:#ff4d9d;
+color:white;
+}
+
+.no{
+background:#222;
+color:white;
+border:1px solid white;
+}
+
+footer{
+text-align:center;
+padding:30px;
+color:#aaa;
+}
+
+
+
+</style>
+
+
+</head>
+
+<body>
+  <div class="light light1"></div>
+<div class="light light2"></div>
+<div class="light light3"></div>
+
+<div class="stars">
+<span style="top:5%;left:15%"></span>
+<span style="top:10%;left:70%"></span>
+<span style="top:30%;left:40%"></span>
+<span style="top:50%;left:85%"></span>
+<span style="top:65%;left:10%"></span>
+<span style="top:75%;left:55%"></span>
+<span style="top:90%;left:30%"></span>
+</div>
+
+<section class="hero">
+
+<h1 id="typing"></h1>
+
+<p>
+Aku tahu mungkin kata "maaf" tidak bisa langsung menghapus rasa kecewa yang kamu rasakan. Tapi aku berharap, halaman kecil ini bisa menunjukkan bahwa aku benar-benar menyesal dan ingin memperbaiki semuanya.
+</p>
+
+<button class="btn">
+Baca Suratku ❤️
+</button>
+
+</section>
+
+<section class="section">
+
+<div class="card">
+
+<h2>Untuk Kamu...</h2>
+
+<p>
+Aku sadar aku telah melakukan kesalahan. Kesalahan yang mungkin membuatmu kecewa, sedih, bahkan mempertanyakan semua yang sudah kita jalani.
+</p>
+
+<p>
+Percayalah, bukan itu yang aku inginkan. Aku menyesal bukan karena takut kehilangan, tapi karena aku tahu aku telah menyakiti seseorang yang paling berharga dalam hidupku.
+</p>
+
+<p>
+Kalau aku diberi satu kesempatan lagi, aku ingin memperbaiki semuanya. Bukan lewat janji-janji manis, tapi lewat tindakan yang akan kubuktikan setiap hari.
+</p>
+
+<p>
+Aku hanya berharap kamu masih mau membuka sedikit ruang di hatimu untukku.
+</p>
+
+</div>
+
+<div class="gallery">
+
+<div class="photo">
+<img src="c:\Users\ADVAN\Downloads\WhatsApp Image 2026-07-13 at 01.55.08.jpeg" alt="">
+<p>kamuuuu 1 ❤️</p>
+</div>
+
+<div class="photo">
+<img src="c:\Users\ADVAN\Downloads\WhatsApp Image 2026-07-13 at 01.54.40.jpeg" alt="">
+<p>kamuuuu 2 ❤️</p>
+</div>
+
+<div class="photo">
+<img src="c:\Users\ADVAN\Downloads\WhatsApp Image 2026-07-13 at 01.58.18.jpeg" alt="">
+<p>kamuuuu 3 ❤️</p>
+</div>
+
+</div>
+
+<div class="count">
+
+<h2>Aku Akan Terus Berusaha</h2>
+
+<div class="timer" id="timer">
+00:00:00
+</div>
+
+</div>
+
+<div class="buttons">
+
+<button class="yes">
+Maafin Aku ❤️
+</button>
+
+<button class="no" id="noBtn">
+Masih Ngambek 😤
+</button>
+
+</div>
+
+</section>
+
+<footer>
+
+Dibuat dengan penuh penyesalan dan cinta ❤️
+
+</footer>
+<script>
+// ===================== Typing Effect =====================
+
+const text = "I'm Really Sorry, My Love ❤️";
+const typing = document.getElementById("typing");
+
+let i = 0;
+
+function type(){
+
+if(i < text.length){
+
+typing.innerHTML += text.charAt(i);
+
+i++;
+
+setTimeout(type,80);
+
+}
+
+}
+
+type();
+
+
+// ===================== Countdown =====================
+
+const timer = document.getElementById("timer");
+
+const start = new Date();
+
+function updateTimer(){
+
+const now = new Date();
+
+const diff = now - start;
+
+const hour = String(Math.floor(diff/3600000)).padStart(2,"0");
+
+const minute = String(Math.floor(diff%3600000/60000)).padStart(2,"0");
+
+const second = String(Math.floor(diff%60000/1000)).padStart(2,"0");
+
+timer.innerHTML = hour+":"+minute+":"+second;
+
+}
+
+setInterval(updateTimer,1000);
+
+
+// ===================== Tombol Kabur =====================
+
+const noBtn = document.getElementById("noBtn");
+
+noBtn.addEventListener("mouseover",moveButton);
+noBtn.addEventListener("touchstart",moveButton);
+
+function moveButton(){
+
+const x = Math.random()*(window.innerWidth-150);
+
+const y = Math.random()*(window.innerHeight-80);
+
+noBtn.style.position="fixed";
+noBtn.style.left=x+"px";
+noBtn.style.top=y+"px";
+
+}
+
+
+// ===================== Hati Berjatuhan =====================
+
+function createHeart(){
+
+const heart=document.createElement("div");
+
+heart.innerHTML="❤️";
+
+heart.style.position="fixed";
+heart.style.left=Math.random()*100+"vw";
+heart.style.top="-30px";
+heart.style.fontSize=(20+Math.random()*25)+"px";
+heart.style.pointerEvents="none";
+heart.style.zIndex="999";
+
+document.body.appendChild(heart);
+
+let pos=-30;
+
+const speed=2+Math.random()*3;
+
+const anim=setInterval(()=>{
+
+pos+=speed;
+
+heart.style.top=pos+"px";
+
+if(pos>window.innerHeight){
+
+clearInterval(anim);
+
+heart.remove();
+
+}
+
+},20);
+
+}
+
+setInterval(createHeart,400);
+
+
+// ===================== Confetti =====================
+
+function confetti(){
+
+for(let i=0;i<120;i++){
+
+const c=document.createElement("div");
+
+c.style.position="fixed";
+
+c.style.width="8px";
+
+c.style.height="8px";
+
+c.style.background=["#ff4d9d","#8a2be2","#ffffff","#ff99cc"][Math.floor(Math.random()*4)];
+
+c.style.left=Math.random()*100+"vw";
+
+c.style.top="-10px";
+
+c.style.zIndex="9999";
+
+document.body.appendChild(c);
+
+let top=-10;
+
+const speed=3+Math.random()*5;
+
+const fall=setInterval(()=>{
+
+top+=speed;
+
+c.style.top=top+"px";
+
+c.style.transform=`rotate(${top*3}deg)`;
+
+if(top>window.innerHeight){
+
+clearInterval(fall);
+
+c.remove();
+
+}
+
+},20);
+
+}
+
+}
+
+
+// ===================== Tombol Maaf =====================
+
+document.querySelector(".yes").onclick=function(){
+
+confetti();
+
+alert("❤️ Terima kasih sudah memberiku kesempatan lagi. Aku janji akan menjadi lebih baik untukmu ❤️");
+
+}
+
+
+// ===================== Scroll Button =====================
+
+document.querySelector(".btn").onclick=function(){
+
+document.querySelector(".section").scrollIntoView({
+
+behavior:"smooth"
+
+});
+
+};
+
+</script>
+<script>
+
+// Efek klik hati
+document.addEventListener("click", function(e){
+
+for(let i=0;i<8;i++){
+
+const heart=document.createElement("div");
+
+heart.innerHTML="💖";
+
+heart.style.position="fixed";
+heart.style.left=e.clientX+"px";
+heart.style.top=e.clientY+"px";
+heart.style.fontSize=(18+Math.random()*15)+"px";
+heart.style.pointerEvents="none";
+heart.style.zIndex="9999";
+
+document.body.appendChild(heart);
+
+const angle=Math.random()*Math.PI*2;
+const speed=40+Math.random()*50;
+
+let x=0;
+let y=0;
+
+const anim=setInterval(()=>{
+
+x+=Math.cos(angle)*2;
+y+=Math.sin(angle)*2+1;
+
+heart.style.transform=`translate(${x*speed/20}px,${y*speed/20}px)`;
+
+heart.style.opacity-=0.03;
+
+if(heart.style.opacity<=0){
+
+clearInterval(anim);
+heart.remove();
+
+}
+
+},20);
+
+}
+
+});
+
+
+// Efek tombol Maafin Aku
+
+document.querySelector(".yes").addEventListener("click",()=>{
+
+document.body.style.transition="1s";
+
+document.body.style.background="#140018";
+
+setTimeout(()=>{
+
+document.body.style.background="#09060f";
+
+},2000);
+
+});
+
+
+// Pesan berganti
+
+const messages=[
+
+"Aku benar-benar minta maaf ❤️",
+
+"Kamu adalah orang yang paling berharga bagiku ❤️",
+
+"Aku ingin memperbaiki semuanya ❤️",
+
+"Aku harap kamu masih mau memberiku kesempatan ❤️"
+
+];
+
+let index=0;
+
+setInterval(()=>{
+
+document.querySelector(".hero p").innerHTML=messages[index];
+
+index++;
+
+if(index>=messages.length){
+
+index=0;
+
+}
+
+},5000);
+
+</script>
+<script>
+
+// =================== Efek Scroll ===================
+
+const card = document.querySelector(".card");
+
+const observer = new IntersectionObserver((entries)=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+card.style.opacity="1";
+card.style.transform="translateY(0)";
+
+}
+
+});
+
+});
+
+card.style.opacity="0";
+card.style.transform="translateY(80px)";
+card.style.transition="1s";
+
+observer.observe(card);
+
+
+// =================== Nama Pacar ===================
+
+// GANTI "Sayang ❤️" dengan nama pacarmu
+
+const nama = "alda erawati  sri rezeki wulandari liliweri❤️";
+
+const h2 = document.querySelector(".card h2");
+
+let n = 0;
+
+h2.innerHTML="";
+
+function tulisNama(){
+
+if(n < nama.length){
+
+h2.innerHTML += nama.charAt(n);
+
+n++;
+
+setTimeout(tulisNama,120);
+
+}
+
+}
+
+setTimeout(tulisNama,1000);
+
+
+// =================== Mawar Berjatuhan ===================
+
+function rose(){
+
+const r=document.createElement("div");
+
+r.innerHTML="";
+
+r.style.position="fixed";
+
+r.style.left=Math.random()*100+"vw";
+
+r.style.top="-50px";
+
+r.style.fontSize=(20+Math.random()*20)+"px";
+
+r.style.pointerEvents="none";
+
+r.style.zIndex="9999";
+
+document.body.appendChild(r);
+
+let y=-50;
+
+let rotate=0;
+
+const anim=setInterval(()=>{
+
+y+=2;
+
+rotate+=4;
+
+r.style.top=y+"px";
+
+r.style.transform=`rotate(${rotate}deg)`;
+
+if(y>window.innerHeight){
+
+clearInterval(anim);
+
+r.remove();
+
+}
+
+},20);
+
+}
+
+setInterval(rose,1800);
+
+
+// =================== Glow Cursor ===================
+
+const glow=document.createElement("div");
+
+glow.style.position="fixed";
+
+glow.style.width="20px";
+
+glow.style.height="20px";
+
+glow.style.borderRadius="50%";
+
+glow.style.background="rgba(255,90,180,.5)";
+
+glow.style.pointerEvents="none";
+
+glow.style.filter="blur(12px)";
+
+glow.style.zIndex="99999";
+
+document.body.appendChild(glow);
+
+document.addEventListener("mousemove",(e)=>{
+
+glow.style.left=e.clientX-10+"px";
+
+glow.style.top=e.clientY-10+"px";
+
+});
+
+</script>
+
+
+</body>
+</html>
